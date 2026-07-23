@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Dataset
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+data/
+
+# Model
+*.keras
